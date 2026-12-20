@@ -14,12 +14,12 @@
     "Chenfanfu Jiang",
     "Yin Yang"
   ],
-  "date": "2026-09-16",
+  "date": "2026-12-01",
   "publishDate": "2026-09-16T00:00:00Z",
   "publication_types": [
     "article-journal"
   ],
-  "publication": "*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*",
+  "publication": "*ACM Transactions on Graphics (SIGGRAPH Asia), 45*(6)",
   "publication_short": "*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*",
   "featured": false,
   "doi": "10.1145/3842501",
@@ -27,6 +27,3 @@
   "url_video": "https://www.youtube.com/watch?v=pBUi2JYn7fI"
 }
 ---
-
-<!-- Date records addition to this site, not the final publication date. -->
-Conditionally accepted to SIGGRAPH Asia 2026.

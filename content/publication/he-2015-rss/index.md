@@ -8,11 +8,11 @@ authors:
 - Hongan Wang
 - Guoping Wang
 - Kun Zhou
-date: '2015-12-01'
+date: '2014-11-01'
 publishDate: '2024-03-03T02:42:26.856480Z'
 publication_types:
 - article-journal
-publication: "*ACM Transactions on Graphics (SIGGRAPH), 34*(1)"
+publication: "*ACM Transactions on Graphics, 34*(1)"
 
 abstract: 'Smoothed particle hydrodynamics (SPH) is efficient, mass preserving, and
   flexible in handling topological changes. However, sparsely sampled thin features

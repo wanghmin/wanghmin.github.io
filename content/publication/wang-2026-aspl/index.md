@@ -10,7 +10,7 @@
     "Ligang Liu",
     "admin"
   ],
-  "date": "2026-09-16",
+  "date": "2026-12-01",
   "publishDate": "2026-09-16T00:00:00Z",
   "publication_types": [
     "paper-conference"
@@ -28,6 +28,3 @@
   ]
 }
 ---
-
-<!-- Date records addition to this site, not the final publication date. -->
-Conditionally accepted to SIGGRAPH Asia 2026.

@@ -9,7 +9,7 @@ date: '2015-02-01'
 publishDate: '2024-03-03T02:42:26.878923Z'
 publication_types:
 - article-journal
-publication: '*Computers & Graphics (Shape Modeling International), 16*'
+publication: '*Computers & Graphics (Shape Modeling International), 46*'
 
 abstract: We introduce a markerless approach to deform a quality human body template
   mesh from its original pose to a different pose specified by a point cloud. The

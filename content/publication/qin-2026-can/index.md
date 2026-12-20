@@ -5,11 +5,11 @@ authors:
 - admin
 - Qingfu Zhang
 - Zhongkai Zhang
-date: '2026-04-06'
+date: '2026-07-01'
 publishDate: '2026-06-16T00:00:00Z'
 publication_types:
 - article-journal
-publication: '*IEEE Transactions on Visualization and Computer Graphics*'
+publication: '*IEEE Transactions on Visualization and Computer Graphics, 32*(7)'
 abstract: >-
   Fast simulation of elastic bodies is fundamental to computer graphics, yet
   current leading methods have a key limitation: they require fixed mesh
