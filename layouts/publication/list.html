@@ -114,8 +114,8 @@ html.publication-images-off #other-papers .publication-list-copy:only-child {gri
             {{ with .thumbnail }}<a class="publication-list-image" tabindex="-1" aria-hidden="true" href="{{ $abs }}"><img data-src="{{ . | relURL }}" width="320" height="180" loading="lazy" alt="" {{ if $schematic }}title="Schematic illustration"{{ end }}></a>{{ end }}
             <div class="publication-list-copy">
               <h3 class="publication-title"><a href="{{ $abs }}">{{ .title }}</a></h3>
-              <div class="publication-metadata"><span class="publication-authors">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if eq $a "Huamin Wang" }}<strong class="font-bold">{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}.</span>
-              <span class="publication-venue"><em>{{ with .venue }}{{ . }}{{ else }}arXiv:{{ .id }}, {{ .year }}{{ end }}</em>.</span></div>
+              <div class="publication-metadata"><span class="publication-authors">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if eq $a "Huamin Wang" }}<strong class="font-bold">{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</span>
+              <span class="publication-venue"><em>{{ with .venue }}{{ . }}{{ else }}arXiv:{{ .id }}, {{ .year }}{{ end }}</em></span></div>
               <div class="publication-footer"><div class="publication-links flex flex-wrap">
                 <a class="hb-attachment-link hb-attachment-small" href="https://arxiv.org/pdf/{{ .id }}" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> PDF</a>
                 <a class="hb-attachment-link hb-attachment-small" href="{{ $abs }}" target="_blank" rel="noopener">arXiv</a>
