@@ -20,4 +20,8 @@ tags:
 - virtual try-on
 doi: "10.1145/3799902.3811105"
 summary: "We adapt image editing models for garment re-texturing, enabling changes to fabric appearance in garment images."
+url_pdf: "https://dl.acm.org/doi/pdf/10.1145/3799902.3811105"
+url_code: "https://github.com/Style3D/fabric_tryon-impl"
+url_video: "https://style3d.github.io/fabric_tryon/static/videos/ff.mp4"
+links: [{"name":"Page","url":"https://style3d.github.io/fabric_tryon/"},{"name":"Supplement","url":"https://style3d.github.io/fabric_tryon/static/FabricTryOn_suppl.pdf"}]
 ---

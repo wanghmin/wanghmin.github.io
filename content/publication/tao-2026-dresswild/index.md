@@ -30,7 +30,14 @@
   "image": {
     "focal_point": "Center"
   },
-  "publication_date": "2026-12-06"
+  "publication_date": "2026-12-06",
+  "url_video": "https://dresswild.github.io/video.mp4",
+  "links": [
+    {
+      "name": "Page",
+      "url": "https://dresswild.github.io/"
+    }
+  ]
 }
 ---
 

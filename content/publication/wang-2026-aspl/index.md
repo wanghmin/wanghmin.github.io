@@ -17,7 +17,15 @@
   ],
   "publication": "*ACM SIGGRAPH Asia 2026 Conference Papers*",
   "publication_short": "*ACM SIGGRAPH Asia 2026 Conference Papers*",
-  "featured": false
+  "featured": false,
+  "doi": "10.1145/3829340.3842171",
+  "url_pdf": "https://dl.acm.org/doi/pdf/10.1145/3829340.3842171",
+  "links": [
+    {
+      "name": "Page",
+      "url": "https://dl.acm.org/doi/10.1145/3829340.3842171"
+    }
+  ]
 }
 ---
 

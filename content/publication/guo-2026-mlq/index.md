@@ -21,7 +21,10 @@
   ],
   "publication": "*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*",
   "publication_short": "*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*",
-  "featured": false
+  "featured": false,
+  "doi": "10.1145/3842501",
+  "url_pdf": "https://zixuanvickylu.github.io/files/pd-gq.pdf",
+  "url_video": "https://www.youtube.com/watch?v=pBUi2JYn7fI"
 }
 ---
 

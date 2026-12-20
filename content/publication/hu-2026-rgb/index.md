@@ -26,5 +26,8 @@ tags:
 links:
 - name: Page
   url: https://rgbench.github.io/
+- name: Proceedings
+  url: https://ojs.aaai.org/index.php/AAAI/article/view/38894
 url_pdf: "/publication/hu-2026-rgb/Hu-2026-RGB.pdf"
+doi: "10.1609/aaai.v40i22.38894"
 ---

@@ -25,9 +25,14 @@
     {
       "name": "Page",
       "url": "https://fox2049.github.io/tailorcopilot/"
+    },
+    {
+      "name": "Supplement",
+      "url": "https://fox2049.github.io/tailorcopilot/static/docs/Supplementary_Material.pdf"
     }
   ],
-  "featured": true
+  "featured": true,
+  "url_video": "https://fox2049.github.io/tailorcopilot/static/videos/CameraReady.mp4"
 }
 ---
 
