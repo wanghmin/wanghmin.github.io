@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
+    "authors": [
+      "Guanxiong Chen",
+      "Qianjun Xia",
+      "Jiawei Peng",
+      "Heng Zhang",
+      "Pengyu Jing",
+      "Bole Ma",
+      "Justin Qian",
+      "Yixian Cheng",
+      "Ziyi Jiao",
+      "Bingyang Zhou",
+      "Yiduo Qu",
+      "Luoxin Ye",
+      "Kaifeng Zhang",
+      "Kunyi Wang",
+      "Weijia Zeng",
+      "Yunuo Chen",
+      "Pengzhi Yang",
+      "Ziqiu Zeng",
+      "Siyuan Luo",
+      "Huamin Wang",
+      "Chao Liu",
+      "Alan Yuille",
+      "Fan Shi",
+      "Changxi Zheng",
+      "Yunzhu Li",
+      "Chenfanfu Jiang",
+      "Peter Yichen Chen"
+    ],
+    "id": "2607.19190",
+    "year": "2026",
+    "venue": "CoRL 2026 Workshop on Agentic Robotics",
+    "page": "https://agentic-real2sim.github.io/",
+    "thumbnail": "media/workshops/agentic.jpg"
+  },
+  {
+    "title": "WorldContact: A Contact-Centric World Model for Scalable Robot Learning",
+    "authors": [
+      "Caoliwen Wang",
+      "Mengdi Wang",
+      "Heng Zhang",
+      "Shixun Huang",
+      "Siyuan Chen",
+      "Chao Liu",
+      "Anpei Chen",
+      "Zhendong Wang",
+      "Peter Yichen Chen",
+      "Huamin Wang"
+    ],
+    "id": "2609.19600",
+    "year": "2026",
+    "thumbnail": "media/workshops/world.jpg"
+  },
+  {
+    "title": "Curly Hair Simulation using Curly Finite Elements",
+    "authors": [
+      "Xinming Pei",
+      "Zhendong Wang",
+      "Lei Lan",
+      "Weiwei Xu",
+      "Yin Yang",
+      "Huamin Wang"
+    ],
+    "id": "2607.22103",
+    "year": "2026",
+    "thumbnail": "media/workshops/curly-hair.jpg"
+  },
+  {
+    "title": "Learning-based Seam Correspondence Reconstruction in Sewing Patterns",
+    "authors": [
+      "Zhendong Wang",
+      "Jintong Wang",
+      "Chen Liu",
+      "Yao Jin",
+      "Ligang Liu",
+      "Huamin Wang"
+    ],
+    "id": "2607.21213",
+    "year": "2026",
+    "thumbnail": "media/workshops/auto-sewing.jpg"
+  },
+  {
+    "title": "Generalizable Friction Coefficient Estimation via Material Embedding and Proxy Interaction Modeling",
+    "authors": [
+      "Zhendong Wang",
+      "Huamin Wang"
+    ],
+    "id": "2604.24188",
+    "year": "2026",
+    "thumbnail": "media/workshops/loss-curve.jpg"
+  },
+  {
+    "title": "A Variational Staggered Particle Framework for Incompressible Free-Surface Flows",
+    "authors": [
+      "Xiaowei He",
+      "Huamin Wang",
+      "Guoping Wang",
+      "Hongan Wang",
+      "Enhua Wu"
+    ],
+    "id": "2001.09421",
+    "year": "2020"
+  },
+  {
+    "title": "NeuralDrop: DNN-based Simulation of Small-Scale Liquid Flows on Solids",
+    "authors": [
+      "Rajaditya Mukherjee",
+      "Qingyang Li",
+      "Zhili Chen",
+      "Shicheng Chu",
+      "Huamin Wang"
+    ],
+    "id": "1811.02517",
+    "year": "2018"
+  }
+]
