@@ -31,7 +31,7 @@
     "cloth simulation",
     "benchmark"
   ],
-  "featured": false,
+  "featured": true,
   "url_pdf": "https://arxiv.org/pdf/2611.31577",
   "links": [
     {

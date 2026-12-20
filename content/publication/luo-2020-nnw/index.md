@@ -1,5 +1,5 @@
 ---
-featured: true
+featured: false
 title: 'NNWarp: Neural Network-Based Nonlinear Deformation'
 authors:
 - Ran Luo

@@ -52,10 +52,8 @@ html.publication-images-off .pub-list-item.publication-with-image { grid-templat
 .publication-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 6px; }
 .publication-footer .publication-labels { margin: 0; }
 
-.publication-footer .publication-labels,
-.publication-footer .publication-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.publication-footer .publication-label,
-.publication-footer .publication-links > a {
+.publication-footer .publication-labels { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.publication-footer .publication-label {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -75,13 +73,7 @@ html.publication-images-off .pub-list-item.publication-with-image { grid-templat
   text-decoration: none;
 }
 .publication-footer .publication-label { background: #f0f2f5; color: #586372; }
-.publication-footer .publication-links > a { background: #f0f0ff; color: #5146b8; transition: background-color .15s ease; }
-.publication-footer .publication-links > a:hover { background: #e1dfff; color: #37308f; }
-.publication-footer .publication-links > a:focus-visible { outline: 2px solid #6366f1; outline-offset: 2px; }
-.publication-footer .publication-links svg { width: 14px; height: 14px; flex: 0 0 14px; }
 .dark .publication-footer .publication-label { background: #293140; color: #d0d7e2; }
-.dark .publication-footer .publication-links > a { background: #302d4c; color: #c4bfff; }
-.dark .publication-footer .publication-links > a:hover { background: #413b65; }
 
 .publication-index .pub-year { display: flex; align-items: center; gap: 18px; }
 .publication-year-rule { flex: 1; height: 1px; background: #e8eaf0; }
@@ -126,6 +118,39 @@ html.publication-images-off .pub-list-item.publication-with-image { grid-templat
 .dark .publication-footer .publication-label { background: transparent; color: #b8c0cc; }
 .publication-citation-stack { display: flex; flex-direction: column; gap: 24px; }
 .publication-citation-stack > .pub-list-item.publication-with-image { margin-top: 0; margin-bottom: 0; }
+
+.publication-footer .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 15px;
+}
+a.hb-attachment-link.hb-attachment-small,
+a.hb-attachment-link.hb-attachment-large {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.55;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #5843b5;
+  white-space: nowrap;
+  text-decoration: none;
+}
+a.hb-attachment-link.hb-attachment-large { font-size: 15px; margin-inline-end: 12px; }
+.dark a.hb-attachment-link { color: #c4baff; }
+a.hb-attachment-link:is(:hover,:focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+a.hb-attachment-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 </style>
 
 <script>

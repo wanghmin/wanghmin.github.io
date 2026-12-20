@@ -30,7 +30,7 @@
     "cloth simulation",
     "sim-to-real"
   ],
-  "featured": false,
+  "featured": true,
   "url_pdf": "https://arxiv.org/pdf/2606.15338",
   "links": [
     {
