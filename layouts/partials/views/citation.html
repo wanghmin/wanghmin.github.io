@@ -5,11 +5,15 @@
   <a class="publication-list-image" href="{{ $item.RelPermalink }}" tabindex="-1" aria-hidden="true">
     {{ $resource := partial "functions/get_featured_image.html" $item }}
     {{ with $resource }}
-      {{ $image := .Fill "320x180 Center" }}
+      {{ $image := .Fit "384x216" }}
       {{ if ne $image.MediaType.SubType "gif" }}{{ $image = $image.Process "webp q75" }}{{ end }}
       <img data-src="{{ $image.RelPermalink }}" width="320" height="180" alt="" loading="lazy" decoding="async">
     {{ else }}
-      <img data-src="{{ "media/publication-default.svg" | relURL }}" width="320" height="180" alt="" loading="lazy" decoding="async" class="publication-default-image">
+      {{ with $item.Params.schematic }}
+        <img data-src="{{ . | relURL }}" width="320" height="180" alt="Schematic illustration" title="Schematic illustration" loading="lazy" decoding="async">
+      {{ else }}
+        <img data-src="{{ "media/publication-default.svg" | relURL }}" width="320" height="180" alt="" loading="lazy" decoding="async" class="publication-default-image">
+      {{ end }}
     {{ end }}
   </a>
   <div class="publication-list-copy">

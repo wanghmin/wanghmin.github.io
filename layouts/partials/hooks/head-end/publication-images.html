@@ -20,7 +20,8 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: #fff;
 }
 .publication-list-copy { min-width: 0; overflow-wrap: anywhere; line-height: 1.4; }
 .publication-list-copy > .flex { row-gap: 3px; margin-top: 3px; }
@@ -138,16 +139,16 @@ a.hb-attachment-link.hb-attachment-large {
   background: transparent !important;
   box-shadow: none;
   font-family: inherit;
-  font-size: 13px;
+  font-size: .875rem;
   font-weight: 550;
-  line-height: 1.55;
+  line-height: 1.5;
   letter-spacing: normal;
   text-transform: none;
   color: #5843b5;
   white-space: nowrap;
   text-decoration: none;
 }
-a.hb-attachment-link.hb-attachment-large { font-size: 15px; margin-inline-end: 12px; }
+a.hb-attachment-link.hb-attachment-large { font-size: 1rem; margin-inline-end: 12px; }
 .dark a.hb-attachment-link { color: #c4baff; }
 a.hb-attachment-link:is(:hover,:focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
 a.hb-attachment-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

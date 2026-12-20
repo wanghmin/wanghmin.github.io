@@ -102,7 +102,9 @@
       "Enhua Wu"
     ],
     "id": "2001.09421",
-    "year": "2020"
+    "year": "2020",
+    "thumbnail": "media/schematics/staggered.svg",
+    "schematic": true
   },
   {
     "title": "NeuralDrop: DNN-based Simulation of Small-Scale Liquid Flows on Solids",
@@ -114,6 +116,8 @@
       "Huamin Wang"
     ],
     "id": "1811.02517",
-    "year": "2018"
+    "year": "2018",
+    "thumbnail": "media/schematics/neural.svg",
+    "schematic": true
   }
 ]

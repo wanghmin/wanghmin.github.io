@@ -1,5 +1,5 @@
 {{ $item := .item }}
-{{ $fill_image := .config.fill_image | default true }}
+{{ $fill_image := and (ne $item.Section "publication") (.config.fill_image | default true) }}
 
 {{ $resource := partial "functions/get_featured_image.html" $item }}
 {{ $anchor := $item.Params.image.focal_point | default "Center" }}

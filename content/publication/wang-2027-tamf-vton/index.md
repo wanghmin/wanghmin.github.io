@@ -22,6 +22,7 @@
     "generative AI"
   ],
   "featured": false,
+  "schematic": "media/schematics/wang-2027-tamf-vton.svg",
   "url_pdf": "https://arxiv.org/pdf/2607.14807",
   "publication_date": "2027-02-16"
 }
